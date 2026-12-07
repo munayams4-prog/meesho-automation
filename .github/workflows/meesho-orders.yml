@@ -43,5 +43,5 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           MEESHO_COOKIE_JSON: ${{ secrets.MEESHO_COOKIE_JSON }}
+          ENABLE_ORDER_ACTIONS: ${{ vars.ENABLE_ORDER_ACTIONS }}
         run: python meesho_bot.py
-        
